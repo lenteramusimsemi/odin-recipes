@@ -1,3 +1,3 @@
-##ABOUT##
+# ABOUT
 
-this is practice html from The Odin Project
+this is practice HTML from The Odin Project
